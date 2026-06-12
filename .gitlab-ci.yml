@@ -4,4 +4,4 @@ mirror-to-github:
     - git remote add github https://oauth2:${GITHUB_TOKEN}@github.com/SeanRWelsh/100-days.git
     - git push --mirror github
   only:
-    - main  # or whichever branch you want
+    - main
